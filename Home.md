@@ -1,0 +1,1 @@
+Kalkulator robiony na laborkach. Dodałem opcję dodawania, ale nie działa..
